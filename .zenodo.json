@@ -1,0 +1,45 @@
+{
+  "title": "SFS LoRa Sensor Node Firmware",
+  "description": "Firmware for the SFS LoRa sensor node, measuring feed level and barn microclimate.",
+  "creators": [
+    {
+      "name": "Rode, Martin",
+      "affiliation": "Inokron d.o.o."
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Novak, Jure",
+      "affiliation": "Inokron d.o.o.",
+      "type": "ProjectLeader"
+    },
+    {
+      "name": "Inokron d.o.o.",
+      "type": "RightsHolder"
+    }
+  ],
+  "license": "gpl-3.0-only",
+  "keywords": [
+    "OpenAgri",
+    "SIP13",
+    "precision livestock farming",
+    "feed monitoring",
+    "firmware",
+    "LoRa",
+    "STM32"
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101134083"
+    }
+  ],
+  "notes": "Developed by Inokron d.o.o. under the OpenAgri project (SIP13), funded by the European Union.",
+  "communities": [
+    {
+      "identifier": "openagri"
+    }
+  ]
+}
